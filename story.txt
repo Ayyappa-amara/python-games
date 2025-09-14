@@ -1,0 +1,2 @@
+GET MY <price> GUIDE
+This video contains over <hours> hours of <programming language> project tutorials designed to help you master <programming language> and learn through projects! There are over <hours - 2> unique python project walkthroughs in this content that range from <experience> to advanced. See below for the timestamps for these projects.
